@@ -44,9 +44,11 @@ The second type are merge commits from version branches. Since only signed commi
 
 Version branches ensure that the version of the app (determined by the file info.xml) corresponds to the version of the release.
 
-Version branches can be generated after a commit from dependabot to update the app version with the new dependencies. In this case the branch is quite simple: There is only the update of info.xml and a merge to dev to test the code under the update dependencies.
+Version branches can be generated after a commit from dependabot to update the app version with the new dependencies. In this case the branch is quite simple: There is only the update of info.xml and a merge to dev to test the code under the update dependencies. This is the dependancy update path.
 
-If there are code changes of the repo there is a more complex version branch that can (even should) lead to issue branches.
+If there are code changes of the repo there is a more complex version branch that can (even should) lead to issue branches. This is called the develop path.
+
+The version `A.B.C` is chosen via [semantic versioning](https://semver.org/). So version branches from dependabot updates only changes the part `C`, whereas version branches which comes from the develop path can change all parts of the version tag.
 
 ## `issX`
 
