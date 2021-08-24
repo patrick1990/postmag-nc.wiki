@@ -1,5 +1,3 @@
-**Only open PRs that merge to dev. PRs will be refused and closed if they merge to a different branch!**
-
 In this repo the following branch structure is used.
 
 ```
@@ -35,7 +33,9 @@ The app version update follows [semantic versioning](https://semver.org/).
 
 ## dev
 
-`dev` holds the current development status. Direct commits are not allowed, only commits via PRs are feasible.
+`dev` holds the current development status.
+
+**Direct commits are not allowed, only commits via PRs are feasible.**
 
 ## issue (issX) or dependabot branches
 
